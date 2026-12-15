@@ -11,7 +11,7 @@ namespace APIVerve.API.Exoplanets
     public class ExoplanetsQueryOptions
     {
         /// <summary>
-        /// Planet name, e.g. Kepler-22 b or Proxima Cen b; spacing, case and hyphens are ignored. A host star name lists its planets
+        /// Planet name, e.g. Kepler-22 b, Proxima Cen b or Proxima Centauri b; spacing, case and hyphens are ignored, and spelled-out constellation and Greek letter names (51 Pegasi b, Epsilon Eridani b) are read as the archive's abbreviations. A host star name lists its planets
         /// </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
@@ -35,7 +35,7 @@ namespace APIVerve.API.Exoplanets
         public int? Year { get; set; }
 
         /// <summary>
-        /// Planet type filter: terrestrial, super-earth, neptune-like or gas giant
+        /// Planet type filter: terrestrial, super-earth, neptune-like, gas giant, or hot jupiter (a gas giant with an orbit under 10 days)
         /// </summary>
         [JsonProperty("type")]
         public string Type { get; set; }
