@@ -49,11 +49,11 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/exoplanets?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [name] - Planet name, e.g. Kepler-22 b or Proxima Cen b; spacing, case and hyphens are ignored. A host star name lists its planets [maxLength: 80]
+/// * [name] - Planet name, e.g. Kepler-22 b, Proxima Cen b or Proxima Centauri b; spacing, case and hyphens are ignored, and spelled-out constellation and Greek letter names (51 Pegasi b, Epsilon Eridani b) are read as the archive's abbreviations. A host star name lists its planets [maxLength: 80]
 /// * [host] - Host star name, e.g. TRAPPIST-1, to list every planet in that system innermost first [maxLength: 80]
 /// * [method] - Discovery method filter: transit, radial velocity (rv), imaging, microlensing, astrometry, transit timing variations, eclipse timing variations, pulsar timing, pulsation timing variations, orbital brightness modulation or disk kinematics [maxLength: 40]
 /// * [year] - Discovery year filter, e.g. 2016 [min: 1989, max: 2100]
-/// * [type] - Planet type filter: terrestrial, super-earth, neptune-like or gas giant [maxLength: 20]
+/// * [type] - Planet type filter: terrestrial, super-earth, neptune-like, gas giant, or hot jupiter (a gas giant with an orbit under 10 days) [maxLength: 20]
 /// * [habitable] - true lists only planets in the optimistic habitable zone (0.32 to 1.78 times Earth's sunlight); false only those outside it
 /// * [limit] - Maximum planets to return, 1 to 100. Free plans get up to 10 [min: 1, max: 100]
 class ExoplanetsClient {
